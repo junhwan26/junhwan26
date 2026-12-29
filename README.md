@@ -2,7 +2,7 @@
 
 ## Junhwan 
 
-[![Gmail Badge](https://img.shields.io/badge/junhwan26@korea.ac.kr-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:junhwan26@korea.ac.kr) &nbsp; [![instagram Badge](https://img.shields.io/badge/@jxnhwxn26-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/jxnhwxn26/) &nbsp; [![Kaggle Badge](https://img.shields.io/badge/Junhwan26-20BEFF?style=flat-square&logo=Kaggle&logoColor=white)](https://www.kaggle.com/junhwan26) &nbsp;
+[![Gmail Badge](https://img.shields.io/badge/junhwan26@kaist.ac.kr-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:junhwan26@kaist.ac.kr) &nbsp; [![instagram Badge](https://img.shields.io/badge/@jxnhwxn26-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/jxnhwxn26/) &nbsp; [![Kaggle Badge](https://img.shields.io/badge/Junhwan26-20BEFF?style=flat-square&logo=Kaggle&logoColor=white)](https://www.kaggle.com/junhwan26) &nbsp;
 
 </br>
 
